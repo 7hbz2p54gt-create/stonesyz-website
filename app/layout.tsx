@@ -3,6 +3,7 @@ import { Inter_Tight } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import SpeedInsightsNoQuery from "@/components/SpeedInsightsNoQuery";
 import { BRAND, CONTACT_EMAIL, LEGAL_NAME, PANZO_URL, SITE_URL } from "@/components/site";
 
 // Inter Tight for headlines and text (SIL OFL), self-hosted by next/font at build time.
@@ -75,6 +76,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        {/* Page speed on every page, production deployment only (owner 2026-12-12). */}
+        {process.env.VERCEL_ENV === "production" ? <SpeedInsightsNoQuery /> : null}
       </body>
     </html>
   );
