@@ -1,0 +1,25 @@
+# StoneSyz
+
+> StoneSyz (Stonesyz Private Limited) is a technology company in India. It builds simple, reliable systems for real business problems, starting in India, the United Arab Emirates and Singapore. Its first product is Panzo, software for interior and fit-out firms.
+
+Website: https://stonesyz.com. Contact: hello@stonesyz.com.
+
+Key facts, as stated on the pages below:
+
+- Mission: build reliable, simple systems that solve real problems. Vision: enduring technology that simplifies how businesses work and grow.
+- The name: "Stone" for strength, stability and endurance; "Syz" for systems. The mark is three stones in balance: Foundation, Systems, Growth.
+- What it makes, by kind of business:
+  - Interior and fit-out firms: Panzo. Panzo Studio runs the work from first enquiry to handover and service; Panzo Mobile keeps the site team connected from the phone; Panzo People covers attendance, leave and team records.
+  - Software companies: accounts, subscriptions, GST billing (monthly, quarterly or yearly) and spending.
+  - Real estate builders: every unit and its status in one live grid, master plan, building and floor views, and unit holds that free themselves when time is up.
+- Values: Strong Foundations, Simplicity by Design, Purposeful Innovation, Trust and Ownership, Built for Growth.
+
+## Pages
+
+- [Home](https://stonesyz.com/): what StoneSyz does and what it makes
+- [About](https://stonesyz.com/about): the story behind the name, vision, mission and values
+- [Privacy](https://stonesyz.com/privacy): how the website handles personal information
+
+## Products
+
+- [Panzo](https://thepanzo.com): software for interior, fit-out, modular and turnkey firms; full details in https://thepanzo.com/llms.txt
